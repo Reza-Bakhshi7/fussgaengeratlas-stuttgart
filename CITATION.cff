@@ -2,6 +2,9 @@ cff-version: 1.2.0
 message: "Please cite the repository snapshot and record the access date. A Zenodo DOI has not been assigned."
 type: dataset
 title: "Pedestrian Atlas Stuttgart"
+version: "2026-09-15"
+date-released: "2026-12-13"
+license: ODbL-1.0
 authors:
   - family-names: "Bakhshi"
     given-names: "Mohammadreza"

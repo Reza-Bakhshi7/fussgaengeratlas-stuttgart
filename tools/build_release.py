@@ -7,7 +7,7 @@ def main():
     subprocess.run([sys.executable,str(ROOT/'tools/verify_delivery.py')],check=True)
     out=ROOT/'dist/PedestrianAtlas_Stuttgart_2026-09-15.zip'
     out.parent.mkdir(exist_ok=True)
-    files=[ROOT/'Fussgaengeratlas_Stuttgart.gpkg',ROOT/'Fussgaengeratlas_Stuttgart.qgz',ROOT/'README_PACKAGE.md',ROOT/'SOURCES_AND_RIGHTS.md',ROOT/'CITATION.cff',ROOT/'data/manifest.json']
+    files=[ROOT/'Fussgaengeratlas_Stuttgart.gpkg',ROOT/'Fussgaengeratlas_Stuttgart.qgz',ROOT/'README_PACKAGE.md',ROOT/'SOURCES_AND_RIGHTS.md',ROOT/'CITATION.cff',ROOT/'LICENSE.md',ROOT/'data/manifest.json']
     for folder in ['Styling','Documentation','methods','LICENSES']:
         files.extend(f for f in (ROOT/folder).rglob('*') if f.is_file())
     # Mode x prevents overwriting an existing archive.

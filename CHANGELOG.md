@@ -1,5 +1,9 @@
 # Changelog
 
+## Citation release 2026-09-15 — 13 December 2026
+
+Added LICENSE.md (licence summary: ODbL 1.0 for the atlas database, CC0 1.0 for the new SVG symbols, source terms unchanged) and version, release date and licence in CITATION.cff. README noise wording aligned with the thesis. The release ZIP now includes LICENSE.md. Checksums updated; atlas data unchanged.
+
 ## Authorship and database licence — 8 November 2026
 
 Author line clarified (author and owner Mohammadreza Bakhshi, with occasional support from the MobiData BW team); organisation labels removed from method reference headers and handbook title pages. The atlas database is stated to be available under ODbL 1.0 as an OpenStreetMap derived database. Checksums updated; atlas data unchanged.

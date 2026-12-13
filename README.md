@@ -31,7 +31,7 @@ Source files and licence evidence supplied by the author are catalogued in [sour
 
 ## Interpretation
 
-This is an analytical dataset, not a guarantee of an accessible route. Slope is calculated from endpoint elevation differences; intermediate changes may be missed. Surface information is unknown for 42.5% of segments. Shade and UTCI represent fixed scenarios, wind is heuristic, and noise describes long-term mapped conditions. Missing noise values do not prove quiet conditions. Extreme slope values require review. See the main documentation before analysis.
+This is an analytical dataset, not a guarantee of an accessible route. Slope is calculated from endpoint elevation differences; intermediate changes may be missed. Surface information is unknown for 42.5% of segments. Shade and UTCI represent fixed scenarios, wind is heuristic, and noise describes long-term mapped conditions. Segments without a mapped noise value lie below the 55 dB(A) mapping threshold of the city noise maps and are shown as quiet; no numerical level is assigned. Extreme slope values require review. See the main documentation before analysis.
 
 ## Authorship and context
 
@@ -39,8 +39,8 @@ Author and owner: **Mohammadreza Bakhshi**. Developed with occasional support fr
 
 ## Citation and status
 
-The data package is documented as dated **15 September 2026**; repository preparation on 26 October 2026 is not a data refresh. `CITATION.cff` contains dataset citation metadata for this repository snapshot. **No DOI has been assigned.** Zenodo archiving is deferred.
+The data package is documented as dated **15 September 2026**; repository preparation on 26 October 2026 is not a data refresh. `CITATION.cff` contains dataset citation metadata for this repository snapshot. **No DOI has been assigned.** Zenodo archiving is deferred. The fixed snapshot is the GitHub release [2026-09-15](https://github.com/Reza-Bakhshi7/fussgaengeratlas-stuttgart/releases/tag/2026-09-15), which also offers the ready-to-open ZIP.
 
 The related application is available at https://sonnenpfad-stuttgart.de/; its source and deployment are maintained separately.
 
-This repository contains material from several sources. Use the source-specific conditions in [SOURCES_AND_RIGHTS.md](SOURCES_AND_RIGHTS.md); public access does not apply a new blanket licence to every file. The newly drawn symbols are described in [Styling/SVG/README.md](Styling/SVG/README.md).
+This repository contains material from several sources. Use the source-specific conditions in [SOURCES_AND_RIGHTS.md](SOURCES_AND_RIGHTS.md); public access does not apply a new blanket licence to every file. A short licence summary is in [LICENSE.md](LICENSE.md): ODbL 1.0 for the atlas database, CC0 1.0 for the new SVG symbols, source terms as listed. The newly drawn symbols are described in [Styling/SVG/README.md](Styling/SVG/README.md).
