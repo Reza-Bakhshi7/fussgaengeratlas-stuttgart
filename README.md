@@ -26,6 +26,7 @@ Source files and licence evidence supplied by the author are catalogued in [sour
 - [German main documentation](Documentation/Fussgaengeratlas_Stuttgart_Hauptdokumentation_DE.docx) and [English main documentation](Documentation/Fussgaengeratlas_Stuttgart_Hauptdokumentation_EN.docx).
 - [Current technical verification](Documentation/REPOSITORY_QA.md), with separate scientific and privacy limitations.
 - [Method references](methods/README.md), [method review](methods/METHOD_REVIEW.md), [source register](Documentation/SOURCE_REGISTER.csv), and [reproduction scope](Documentation/REPRODUCIBILITY.md).
+- [District analysis results](results/README.md): results slides (PDF) and district comparison workbook (XLSX).
 - [Publication review](Documentation/PUBLICATION_REVIEW.md).
 - [Sources and rights](SOURCES_AND_RIGHTS.md), [terrain notes](Documentation/TERRAIN.md), and [publication preparation](Documentation/PUBLICATION.md).
 

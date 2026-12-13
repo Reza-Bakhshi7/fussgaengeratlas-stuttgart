@@ -1,5 +1,9 @@
 # Changelog
 
+## District analysis results — 13 December 2026
+
+Added results/ with the district analysis slides (PDF; examiner names removed from the title slide, document metadata cleaned) and the district comparison workbook (XLSX). Atlas data unchanged.
+
 ## Citation release 2026-09-15 — 13 December 2026
 
 Added LICENSE.md (licence summary: ODbL 1.0 for the atlas database, CC0 1.0 for the new SVG symbols, source terms unchanged) and version, release date and licence in CITATION.cff. README noise wording aligned with the thesis. The release ZIP now includes LICENSE.md. Checksums updated; atlas data unchanged.
