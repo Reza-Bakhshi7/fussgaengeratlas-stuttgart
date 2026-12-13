@@ -11,6 +11,13 @@ District-level results derived from the Pedestrian Atlas Stuttgart (data status 
 
 **Reading the ranking.** Rank 1 means the highest share of a condition, not a quality judgement. The overall ranking is a screening order for closer review, not an assessment of walking quality.
 
+**Licence.** The slides (`Fusswegenetz_Analyse_DE.pdf`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The workbook (`Bezirksvergleich_und_Kartenpruefung.xlsx`) is a database derived from the atlas and is licensed, like the atlas, under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Both require attribution.
+
+**How to cite.**
+
+- Bakhshi, M. (2026). *Ergebnisse der Fußwegenetzanalyse* [Presentation slides]. GitHub. https://github.com/Reza-Bakhshi7/fussgaengeratlas-stuttgart/tree/main/results
+- Bakhshi, M. (2026). *Bezirksvergleich und Kartenprüfung* [Data set]. GitHub. https://github.com/Reza-Bakhshi7/fussgaengeratlas-stuttgart/tree/main/results
+
 **Credits and reuse.** © OpenStreetMap contributors (ODbL 1.0). Maps contain data from LGL Baden-Württemberg, Landeshauptstadt Stuttgart, LUBW, MobiData BW / NVBW, BKG and the basemap GeoBasis-DE / BKG (CC BY 4.0). Source-specific terms are in [SOURCES_AND_RIGHTS.md](../SOURCES_AND_RIGHTS.md) and [LICENSE.md](../LICENSE.md).
 
 Author: Mohammadreza Bakhshi. Results status: November 2026; published 13 December 2026.

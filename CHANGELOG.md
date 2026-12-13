@@ -1,5 +1,9 @@
 # Changelog
 
+## Results licence — 13 December 2026
+
+Licence and citation added for results/: slides under CC BY 4.0, district workbook under ODbL 1.0 as a derived database of the atlas. Atlas data unchanged.
+
 ## District analysis results — 13 December 2026
 
 Added results/ with the district analysis slides (PDF; examiner names removed from the title slide, document metadata cleaned) and the district comparison workbook (XLSX). Atlas data unchanged.
