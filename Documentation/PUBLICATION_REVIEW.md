@@ -29,4 +29,4 @@ MANIFEST_SHA256.txt identifies the listed delivery and documentation files. Addi
 3. Interpret the atlas as an analytical research edition. Extreme slopes, unknown surfaces, scenario assumptions, noise-indicator uncertainty and historical algorithm variants are described in methods/METHOD_REVIEW.md.
 4. A fresh QGIS GUI session, full geometry/topology audit, full upstream model rerun and review of external photograph contents remain outside the completed checks.
 
-The Sonnenpfad web app and Oracle routing services are maintained in their separate private repository. Their deployment or routing status is not a verification of this atlas dataset.
+The Sonnenpfad web app and Oracle routing services are maintained in a separate public repository (https://github.com/Reza-Bakhshi7/sonnenpfad-stuttgart). Their deployment or routing status is not a verification of this atlas dataset.
