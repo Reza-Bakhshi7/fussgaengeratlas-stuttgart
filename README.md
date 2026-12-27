@@ -40,7 +40,7 @@ Author and owner: **Mohammadreza Bakhshi**. Developed with occasional support fr
 
 ## Citation and status
 
-The data package is documented as dated **15 September 2026**; repository preparation on 26 October 2026 is not a data refresh. `CITATION.cff` contains dataset citation metadata for this repository snapshot. **No DOI has been assigned.** Zenodo archiving is deferred. The fixed snapshot is the GitHub release [2026-09-15](https://github.com/Reza-Bakhshi7/fussgaengeratlas-stuttgart/releases/tag/2026-09-15), which also offers the ready-to-open ZIP.
+The data package is documented as dated **15 September 2026**; repository preparation on 26 October 2026 is not a data refresh. `CITATION.cff` contains dataset citation metadata for this repository snapshot. **No DOI has been assigned.** Zenodo archiving is deferred. Version 2026-12-27 improves data quality; the data-processing status remains 15 September 2026. The current snapshot is [2026-12-27](https://github.com/Reza-Bakhshi7/fussgaengeratlas-stuttgart/releases/tag/2026-12-27).
 
 The related application is available at https://sonnenpfad-stuttgart.de/; its source and deployment are maintained separately.
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## Data quality revision 2026-12-27 — 27 December 2026
+
+Improved data quality: attribute values in several point layers were revised; point positions and feature counts are unchanged. The crossing display now classifies crossings with traffic signals only. The handbooks and the district analysis results in results/ were updated accordingly. Checksums updated.
+
 ## Results licence — 13 December 2026
 
 Licence and citation added for results/: slides under CC BY 4.0, district workbook under ODbL 1.0 as a derived database of the atlas. Atlas data unchanged.
