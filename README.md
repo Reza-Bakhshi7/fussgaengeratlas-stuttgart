@@ -1,47 +1,78 @@
-# Fußgängeratlas Stuttgart · Pedestrian Atlas Stuttgart
+# Fußgängeratlas Stuttgart
 
-GIS atlas by **Mohammadreza Bakhshi**, combining pedestrian infrastructure, longitudinal slope, surface, modelled summer/winter shade and UTCI, a relative wind index and noise information in Stuttgart.
+**GIS-Atlas des Stuttgarter Fußwegenetzes: Steigung, Oberfläche, Schatten, Hitze, Wind, Lärm und Barrieren für 69.769 Wegabschnitte.**
 
-**Public research snapshot.** The delivered data describe the processing status of 15 September 2026; publication packaging and source documentation were reviewed on 27 October 2026. This repository contains the atlas data and QGIS presentation. The Sonnenpfad application is maintained separately.
+[English version](README.en.md) · [Ergebnisse als Folien (PDF)](results/Fusswegenetz_Analyse_DE.pdf) · [Anwendung Sonnenpfad Stuttgart](https://sonnenpfad-stuttgart.de/)
 
-## Open in QGIS
+![Anteil des Fußwegenetzes mit mehr als 6 % Steigung je Stadtbezirk](results/images/slope_share_by_district.jpg)
 
-1. Download this repository using **Code → Download ZIP** and extract it, or clone it.
-2. Run `python tools/restore_data.py` (Windows: `py tools/restore_data.py`). Python 3.8+ is required; no additional packages.
-3. Open `Fussgaengeratlas_Stuttgart.qgz` in QGIS. Keep `Styling/` beside the project.
+## Fragestellung
 
-The restore command verifies all compressed parts and reconstructs the original 263,344,128-byte GeoPackage. It never overwrites a different existing database. The compressed parts in `data/` keep individual Git files small; downloading a single part is insufficient.
+Wo erschweren Gelände, Belag, Hitze, Lärm und bauliche Barrieren das Gehen in Stuttgart, und welche Stadtbezirke sollten zuerst vor Ort geprüft werden? Der Atlas führt dafür offene Daten in einer Datenbank zusammen und wertet sie für alle 23 Stadtbezirke aus. Er entstand im Rahmen meiner Masterarbeit im Studiengang Sustainable Mobilities (M.Sc.) an der HfWU Nürtingen-Geislingen.
 
-The source project was saved with QGIS 3.44.13. Other versions have not been tested here. All 21 feature layers use **EPSG:25832**. The online OSM basemap requires internet; vector layers are local. DGM1 terrain is **not included and is not required to open this supplied project**.
+## Zentrale Ergebnisse
 
-To verify the local checkout, run `python tools/verify_delivery.py`. To create a ready-to-open ZIP locally, run `python tools/build_release.py`; it does not publish anything. The ZIP has its own README and checksum manifest.
+Bezugsnetz der Bezirksauswertung: 4.305,4 km.
 
-Source files and licence evidence supplied by the author are catalogued in [source_metadata/](source_metadata/README.md). Source-specific licences and required credits are collected in [SOURCES_AND_RIGHTS.md](SOURCES_AND_RIGHTS.md).
+| Thema | Ergebnis |
+|---|---|
+| Steigung | 678,5 km (15,8 %) sind steiler als 6 %. Den höchsten Anteil hat Hedelfingen mit 39,5 %. Zur Datenlücke siehe [Datenqualität](#datenqualität). |
+| Sommerhitze | 63,9 % des Netzes liegen im Sommerszenario in der Klasse „sehr starke Wärmebelastung“. |
+| Schatten | 61,3 % des Netzes haben im Sommerszenario weniger als 30 % Schatten. |
+| Lärm | 817,6 km (19,0 %) des Netzes sind kartiert mit 65 dB(A) oder mehr belastet. |
+| Oberfläche | Für 42,5 % des Netzes ist in OpenStreetMap kein Belag erfasst. |
+| Prüfpriorität | Über 19 Kennzahlen aus 10 Themen steht Wangen auf Rang 1, vor Birkach und Ost. |
 
-## Contents
+Die Rangliste ordnet, wo eine genauere Prüfung zuerst lohnt. Sie ist keine Note für die Qualität des Fußverkehrs.
 
-- QGIS project, 21 QML styles and 11 newly drawn geometric SVG symbols.
-- GeoPackage with 69,769 main-network segments and infrastructure/environment layers.
-- [Layer inventory](Documentation/LAYERS.md) and [field schema](Documentation/DATA_DICTIONARY.json).
-- [German main documentation](Documentation/Fussgaengeratlas_Stuttgart_Hauptdokumentation_DE.docx) and [English main documentation](Documentation/Fussgaengeratlas_Stuttgart_Hauptdokumentation_EN.docx).
-- [Current technical verification](Documentation/REPOSITORY_QA.md), with separate scientific and privacy limitations.
-- [Method references](methods/README.md), [method review](methods/METHOD_REVIEW.md), [source register](Documentation/SOURCE_REGISTER.csv), and [reproduction scope](Documentation/REPRODUCIBILITY.md).
-- [District analysis results](results/README.md): results slides (PDF) and district comparison workbook (XLSX).
-- [Publication review](Documentation/PUBLICATION_REVIEW.md).
-- [Sources and rights](SOURCES_AND_RIGHTS.md), [terrain notes](Documentation/TERRAIN.md), and [publication preparation](Documentation/PUBLICATION.md).
+| Steigung und Treppen im Netz | Sehr starke Wärmebelastung im Sommer |
+|---|---|
+| ![Netzkarte der Steigungen und Treppen](results/images/slope_and_stairs.jpg) | ![Anteil sehr starker Wärmebelastung je Stadtbezirk](results/images/heat_share_by_district.jpg) |
 
-## Interpretation
+Alle Karten, Tabellen und Definitionen liegen in [results/](results/README.md).
 
-This is an analytical dataset, not a guarantee of an accessible route. Slope is calculated from endpoint elevation differences; intermediate changes may be missed. Surface information is unknown for 42.5% of segments. Shade and UTCI represent fixed scenarios, wind is heuristic, and noise describes long-term mapped conditions. Segments without a mapped noise value lie below the 55 dB(A) mapping threshold of the city noise maps and are shown as quiet; no numerical level is assigned. Extreme slope values require review. See the main documentation before analysis.
+## Vorgehen
 
-## Authorship and context
+1. **Daten zusammenführen:** Fußwegenetz und Infrastruktur aus OpenStreetMap, Höhen aus DGM1 und nDOM1 (LGL), Lärmkartierung der Stadt Stuttgart, Wind aus dem Klimaatlas BW (LUBW), Barrierefreiheitsdaten von MobiData BW.
+2. **Attribute ableiten:** Längsneigung aus den Höhen der Endpunkte, Belagsklassen, Schatten und thermischer Komfort (UTCI) für je ein Sommer- und Winterszenario, relativer Windindex, Lärmklasse.
+3. **Auswerten:** Längen, Anteile und Dichten je Stadtbezirk, danach Ränge und eine gemeinsame Prüfpriorität.
+4. **Darstellen:** QGIS-Projekt mit 21 Layern in EPSG:25832, eigenen Stilen und Symbolen sowie 55 Ergebniskarten.
 
-Author and owner: **Mohammadreza Bakhshi**. Developed with occasional support from the MobiData BW team during his student employment. Source-specific data rights remain unchanged.
+Methodische Entscheidungen und ihre Grenzen stehen in der [Methodenprüfung](methods/METHOD_REVIEW.md), die Felder im [Datenkatalog](Documentation/DATA_DICTIONARY.json).
 
-## Citation and status
+## Datenqualität
 
-The data package is documented as dated **15 September 2026**; repository preparation on 26 October 2026 is not a data refresh. `CITATION.cff` contains dataset citation metadata for this repository snapshot. **No DOI has been assigned.** Zenodo archiving is deferred. Version 2026-12-27 improves data quality; the data-processing status remains 15 September 2026. The current snapshot is [2026-12-27](https://github.com/Reza-Bakhshi7/fussgaengeratlas-stuttgart/releases/tag/2026-12-27).
+Die Steigungswerte enthielten 138 Abschnitte über 60 %, im Extremfall 4.095 %. Die Ursache ist für die größten Werte geklärt:
 
-The related application is available at https://sonnenpfad-stuttgart.de/; its source and deployment are maintained separately.
+- **Fehlende Höhenkacheln:** Drei 1-km-Kacheln am Stadtrand fehlen im verwendeten DGM1. Alle 103 Endpunkte darin erhielten die Höhe 0. Dadurch erscheinen 31 Abschnitte (6,2 km) extrem steil und 36 Abschnitte (3,3 km) fälschlich eben. Zusammen sind das 0,2 % der Netzlänge.
+- **Kurze Abschnitte:** Die übrigen 107 Abschnitte über 60 % sind zusammen 0,57 km lang, 98 davon kürzer als 10 m. Hier wirkt sich jeder Höhensprung stark aus, zum Beispiel an Treppen, Mauern und Brücken. Einzeln geprüft sind sie nicht.
 
-This repository contains material from several sources. Use the source-specific conditions in [SOURCES_AND_RIGHTS.md](SOURCES_AND_RIGHTS.md); public access does not apply a new blanket licence to every file. A short licence summary is in [LICENSE.md](LICENSE.md): ODbL 1.0 for the atlas database, CC0 1.0 for the new SVG symbols, source terms as listed. The newly drawn symbols are described in [Styling/SVG/README.md](Styling/SVG/README.md).
+Ohne die betroffenen Abschnitte sinkt die Länge über 6 % von 678,5 auf 672,7 km. Obertürkheim und Süd tauschen dabei die Ränge 2 und 3. Die Daten dieser Ausgabe sind unverändert. Einzelheiten: [Steigungsanomalien](Documentation/SLOPE_ANOMALIES.md).
+
+Außerdem gilt: Schatten und Hitze sind Modellwerte für feste Szenarien, der Windindex ist nicht kalibriert, und fehlende OSM-Angaben bedeuten nicht, dass ein Weg barrierefrei ist.
+
+## In QGIS öffnen
+
+1. Repository über **Code → Download ZIP** laden und entpacken oder klonen.
+2. `python tools/restore_data.py` ausführen (Windows: `py tools/restore_data.py`). Das Skript setzt die Datenbank zusammen und prüft sie. Es braucht nur Python ab Version 3.8.
+3. `Fussgaengeratlas_Stuttgart.qgz` öffnen. Der Ordner `Styling/` muss daneben liegen.
+
+Das Projekt wurde mit QGIS 3.44.13 gespeichert. Die Hintergrundkarte benötigt Internet, alle übrigen Layer liegen lokal vor.
+
+## Aufbau des Repositorys
+
+| Ordner | Inhalt |
+|---|---|
+| `data/` | GeoPackage in komprimierten Teilen |
+| `Styling/` | QGIS-Stile und Symbole |
+| `results/` | Folien, Bezirksvergleich (Excel) und Karten |
+| `Documentation/` | Hauptdokumentation (DE, EN), Datenkatalog, Layerliste, Prüfberichte |
+| `methods/` | Beschreibung und Prüfung der Verfahren |
+| `source_metadata/` | Nachweise zu Quellen und Lizenzen |
+| `tools/` | Wiederherstellung und Prüfung der Daten |
+
+## Autor, Lizenz und Zitierweise
+
+Autor und Inhaber ist **Mohammadreza Bakhshi**. Die Entwicklung erfolgte mit punktueller Unterstützung aus dem MobiData-BW-Team während der Tätigkeit als Werkstudent.
+
+Die Atlasdatenbank steht unter [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), die Ergebnisfolien stehen unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). © OpenStreetMap contributors. Weitere Quellen: LGL Baden-Württemberg, Landeshauptstadt Stuttgart, LUBW, BKG, MobiData BW / NVBW. Alle Pflichtangaben stehen in [SOURCES_AND_RIGHTS.md](SOURCES_AND_RIGHTS.md), die Lizenzübersicht in [LICENSE.md](LICENSE.md). Zitierangaben: [CITATION.cff](CITATION.cff). Datenstand: 15. September 2026, Ausgabe 2026-12-27.

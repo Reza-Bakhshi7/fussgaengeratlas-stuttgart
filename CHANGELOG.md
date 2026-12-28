@@ -1,5 +1,9 @@
 # Changelog
 
+## Documentation revision — 28 December 2026
+
+README rewritten in German with maps and main results; the English text moved to README.en.md. Cause of the extreme slope values documented in Documentation/SLOPE_ANOMALIES.md with a list of all affected segments and tools/check_slope.py. Checksums updated; atlas data unchanged.
+
 ## Data quality revision 2026-12-27 — 27 December 2026
 
 Improved data quality: attribute values in several point layers were revised; point positions and feature counts are unchanged. The crossing display now classifies crossings with traffic signals only. The handbooks and the district analysis results in results/ were updated accordingly. Checksums updated.

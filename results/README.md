@@ -6,8 +6,11 @@ District-level results derived from the Pedestrian Atlas Stuttgart (data status 
 |---|---|
 | `Fusswegenetz_Analyse_DE.pdf` | *Ergebnisse der Fußwegenetzanalyse* (results of the pedestrian network analysis), 80 slides: citywide and district maps for slope, surface, shade, UTCI, wind, noise and infrastructure; the overall district ranking (slides 72–76); data sources (slides 78–80). |
 | `Bezirksvergleich_und_Kartenpruefung.xlsx` | District comparison workbook: network length per district (4,305.4 km in 23 districts), affected lengths, shares and ranks per indicator, class totals and map checks. The sheet *Leseschlüssel* explains all terms; *Originalquellen* lists the sources. |
+| `images/` | Three maps from the slides (slides 19, 22 and 58), used in the README. |
 
 **Reference network.** District shares divide the affected length by the district network length (4,305.4 km in total). The general atlas statistics use the full stored line length (4,831.8 km); the two totals are not mixed.
+
+**Known data gap.** Three terrain tiles were missing during processing. The slope figures therefore count 5.8 km as steeper than 6 % without valid heights. Effect on the district ranks: [slope anomalies](../Documentation/SLOPE_ANOMALIES.md).
 
 **Reading the ranking.** Rank 1 means the highest share of a condition, not a quality judgement. The overall ranking is a screening order for closer review, not an assessment of walking quality.
 
