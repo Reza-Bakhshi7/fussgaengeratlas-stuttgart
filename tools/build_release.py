@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def main():
     subprocess.run([sys.executable,str(ROOT/'tools/restore_data.py')],check=True)
     subprocess.run([sys.executable,str(ROOT/'tools/verify_delivery.py')],check=True)
-    out=ROOT/'dist/PedestrianAtlas_Stuttgart_2026-12-27.zip'
+    out=ROOT/'dist/PedestrianAtlas_Stuttgart_2026-12-29.zip'
     out.parent.mkdir(exist_ok=True)
     files=[ROOT/'Fussgaengeratlas_Stuttgart.gpkg',ROOT/'Fussgaengeratlas_Stuttgart.qgz',ROOT/'README_PACKAGE.md',ROOT/'SOURCES_AND_RIGHTS.md',ROOT/'CITATION.cff',ROOT/'LICENSE.md',ROOT/'data/manifest.json']
     for folder in ['Styling','Documentation','methods','LICENSES']:

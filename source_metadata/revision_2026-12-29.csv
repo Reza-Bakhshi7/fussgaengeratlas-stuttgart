@@ -1,0 +1,6 @@
+source,file,size_bytes,sha256,url,licence
+osm,stuttgart-regbez-261001.osm.pbf,211455613,33c38e015454a5cbd3fabb031bfb35958070626e66e98b770d1c79fd76fc9f42,https://download.geofabrik.de/europe/germany/baden-wuerttemberg/stuttgart-regbez/stuttgart-regbez-261001.osm.pbf,ODbL 1.0
+dgm1,dgm1_32_503_5396_2_bw.zip,13399483,c8865ee0383741796e575aaf272a881352a7c1f9cca18ce7dc828510a850447f,https://opengeodata.lgl-bw.de/data/dgm/dgm1_32_503_5396_2_bw.zip,dl-de/by-2-0
+dgm1,dgm1_32_521_5400_2_bw.zip,14143888,92dd34d1992ddf96b11930c5912e353abc67bce18c50579edb38fb355e5cfde4,https://opengeodata.lgl-bw.de/data/dgm/dgm1_32_521_5400_2_bw.zip,dl-de/by-2-0
+dgm1,dgm1_32_521_5404_2_bw.zip,13699300,1a049dedc61b750832a77cdc8bcf5d42cf9644feb40cda4377b690e8cb6f44cb,https://opengeodata.lgl-bw.de/data/dgm/dgm1_32_521_5404_2_bw.zip,dl-de/by-2-0
+dgm1,dgm1_32_523_5402_2_bw.zip,14783931,845e7dd07d76d4aad39ee104f2b8bf86d35a29304bd1fdff36facbe45c1aedd0,https://opengeodata.lgl-bw.de/data/dgm/dgm1_32_523_5402_2_bw.zip,dl-de/by-2-0

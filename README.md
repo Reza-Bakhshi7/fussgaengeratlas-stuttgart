@@ -2,7 +2,7 @@
 
 GIS atlas by **Mohammadreza Bakhshi**, combining pedestrian infrastructure, longitudinal slope, surface, modelled summer/winter shade and UTCI, a relative wind index and noise information in Stuttgart.
 
-**Public research snapshot.** The delivered data describe the processing status of 15 September 2026; publication packaging and source documentation were reviewed on 27 October 2026. This repository contains the atlas data and QGIS presentation. The Sonnenpfad application is maintained separately.
+**Public research snapshot.** The delivered data describe the processing status of 15 September 2026; publication packaging and source documentation were reviewed on 27 October 2026. On 29 December 2026, building footprints, endpoint elevations and the values derived from them (slope, shade, UTCI, wind index) were revised. This repository contains the atlas data and QGIS presentation. The Sonnenpfad application is maintained separately.
 
 ## Open in QGIS
 
@@ -10,7 +10,7 @@ GIS atlas by **Mohammadreza Bakhshi**, combining pedestrian infrastructure, long
 2. Run `python tools/restore_data.py` (Windows: `py tools/restore_data.py`). Python 3.8+ is required; no additional packages.
 3. Open `Fussgaengeratlas_Stuttgart.qgz` in QGIS. Keep `Styling/` beside the project.
 
-The restore command verifies all compressed parts and reconstructs the original 263,344,128-byte GeoPackage. It never overwrites a different existing database. The compressed parts in `data/` keep individual Git files small; downloading a single part is insufficient.
+The restore command verifies all compressed parts and reconstructs the original 242,028,544-byte GeoPackage. It never overwrites a different existing database. The compressed parts in `data/` keep individual Git files small; downloading a single part is insufficient.
 
 The source project was saved with QGIS 3.44.13. Other versions have not been tested here. All 21 feature layers use **EPSG:25832**. The online OSM basemap requires internet; vector layers are local. DGM1 terrain is **not included and is not required to open this supplied project**.
 
@@ -40,7 +40,7 @@ Author and owner: **Mohammadreza Bakhshi**. Developed with occasional support fr
 
 ## Citation and status
 
-The data package is documented as dated **15 September 2026**; repository preparation on 26 October 2026 is not a data refresh. `CITATION.cff` contains dataset citation metadata for this repository snapshot. **No DOI has been assigned.** Zenodo archiving is deferred. Version 2026-12-27 improves data quality; the data-processing status remains 15 September 2026. The current snapshot is [2026-12-27](https://github.com/Reza-Bakhshi7/fussgaengeratlas-stuttgart/releases/tag/2026-12-27).
+The data package is documented as dated **15 September 2026**; repository preparation on 26 October 2026 is not a data refresh. `CITATION.cff` contains dataset citation metadata for this repository snapshot. **No DOI has been assigned.** Zenodo archiving is deferred. Versions 2026-12-27 and 2026-12-29 improve data quality; network and point layers keep the data-processing status of 15 September 2026, building footprints were completed with the OSM extract of 1 October 2026. The current snapshot is [2026-12-29](https://github.com/Reza-Bakhshi7/fussgaengeratlas-stuttgart/releases/tag/2026-12-29).
 
 The related application is available at https://sonnenpfad-stuttgart.de/; its source and deployment are maintained separately.
 

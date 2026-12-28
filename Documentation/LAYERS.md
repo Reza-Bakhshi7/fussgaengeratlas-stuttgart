@@ -23,7 +23,7 @@ Generated from the supplied GeoPackage; themes repeat the same network.
 | Noise | 69,769 | EPSG:25832 |
 | Shade_Winter | 69,769 | EPSG:25832 |
 | UTCI_Winter | 69,769 | EPSG:25832 |
-| Buildings | 105,521 | EPSG:25832 |
+| Buildings | 122,877 | EPSG:25832 |
 | Stuttgart_Municipality | 1 | EPSG:25832 |
 
 Field names, types, defaults and primary keys: [DATA_DICTIONARY.json](DATA_DICTIONARY.json). Interpretations and units: main documentation. Undocumented field meanings are not inferred.

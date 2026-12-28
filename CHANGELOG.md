@@ -1,5 +1,9 @@
 # Changelog
 
+## Data quality revision 2026-12-29 — 29 December 2026
+
+Improved data quality: building footprints, endpoint elevations and the values derived from them (slope, shade, UTCI, wind index) were revised. Network geometry, point layers, surface and noise values are unchanged. The handbooks and the district analysis results in results/ were updated accordingly. Checksums updated.
+
 ## Data quality revision 2026-12-27 — 27 December 2026
 
 Improved data quality: attribute values in several point layers were revised; point positions and feature counts are unchanged. The crossing display now classifies crossings with traffic signals only. The handbooks and the district analysis results in results/ were updated accordingly. Checksums updated.

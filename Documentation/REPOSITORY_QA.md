@@ -10,4 +10,10 @@ All eleven replacement SVGs parse and render as independent vector images; filen
 
 The root checksum manifest covers its listed delivery/documentation files. Additional author-supplied source extracts are catalogued separately in source_metadata/INVENTORY.csv by Git blob identity and size. A recorded checksum or object identity confirms bytes, not rights or scientific correctness.
 
+## Data quality revision, checked 29 December 2026
+
+SQLite integrity and foreign-key checks pass. The main network keeps 69,769 unique atlas IDs and unchanged geometries; all seven thematic tables match it on identifiers, geometry bytes and every shared attribute. Every segment has endpoint elevations and a wind index. The layer Buildings has 122,877 features. Recalculating the previous edition with the same code reproduces its published district shares and ranking. The winter shade calculation was compared with an independent area-based calculation on 500 segments: mean difference 0.02 percentage points. The district workbook, the slides and their 21 affected maps were updated from the same values.
+
+## Limits
+
 Fresh interactive QGIS rendering, a complete geometry/topology audit and an upstream scientific rerun remain outside these checks. See PUBLICATION_REVIEW.md and methods/METHOD_REVIEW.md for the limits and remaining source-record questions.

@@ -165,19 +165,15 @@
       ],
       [
         "moderate",
-        13685
-      ],
-      [
-        "no_data",
-        8
+        13698
       ],
       [
         "steep",
-        6315
+        6335
       ],
       [
         "very_steep",
-        8066
+        8041
       ]
     ],
     "surface_class": [
@@ -200,20 +196,16 @@
     ],
     "wind_exposure_class": [
       [
-        null,
-        8
-      ],
-      [
         "exposed",
-        6267
+        6450
       ],
       [
         "moderate",
-        50979
+        50654
       ],
       [
         "sheltered",
-        12515
+        12665
       ]
     ],
     "noise_class": [
@@ -245,19 +237,19 @@
       ],
       [
         "high",
-        9518
+        10175
       ],
       [
         "low",
-        12631
+        14449
       ],
       [
         "medium",
-        10737
+        12248
       ],
       [
         "none",
-        30355
+        26369
       ]
     ],
     "shadow_class_winter": [
@@ -267,19 +259,19 @@
       ],
       [
         "high",
-        24380
+        27205
       ],
       [
         "low",
-        7644
+        9338
       ],
       [
         "medium",
-        10309
+        13407
       ],
       [
         "none",
-        20908
+        13291
       ]
     ],
     "utci_class": [
@@ -289,11 +281,11 @@
       ],
       [
         "strong",
-        17897
+        19720
       ],
       [
         "very_strong",
-        45341
+        43518
       ]
     ],
     "utci_class_winter": [
@@ -303,19 +295,19 @@
       ],
       [
         "moderate",
-        49410
+        50046
       ],
       [
         "strong",
-        13831
+        13195
       ]
     ]
   },
   "ranges": {
     "slope_pct": {
       "min": 0.0,
-      "max": 4095.16,
-      "missing": 8
+      "max": 477.07,
+      "missing": 0
     },
     "length_m": {
       "min": 0.04,
@@ -335,7 +327,7 @@
     "wind_exposure_index": {
       "min": 0.0,
       "max": 1.0,
-      "missing": 8
+      "missing": 0
     },
     "utci_avg": {
       "min": 36.300000000000004,
@@ -353,7 +345,7 @@
       "missing": 34523
     }
   },
-  "slope_over_60": 138,
+  "slope_over_60": 107,
   "network_id": {
     "records": 69769,
     "unique_ids": 69769,

@@ -10,6 +10,7 @@ Source credits, terms and verification status: ../SOURCES_AND_RIGHTS.md. File id
 - osm/: supplied OSM extracts and Geofabrik source package.
 - bfrk/: supplied accessibility infrastructure CSV exports.
 - boundary/: supplied Stuttgart administrative-boundary extract.
+- revision_2026-12-29.csv: additional input files of the data quality revision with SHA-256; the files themselves are not included.
 - symbols/: copies of the replacement geometric SVGs used by this public snapshot.
 
 The source-specific licences continue to apply. Do not assume that all inputs share one observation date, or that current catalogue metadata exactly identifies a historical export. Do not upload credentials or private correspondence. The local ZIP builder excludes this source-evidence directory; its normal output contains the finished atlas and reviewed documentation.

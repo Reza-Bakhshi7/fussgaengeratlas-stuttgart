@@ -20,4 +20,4 @@ District-level results derived from the Pedestrian Atlas Stuttgart (data status 
 
 **Credits and reuse.** © OpenStreetMap contributors (ODbL 1.0). Maps contain data from LGL Baden-Württemberg, Landeshauptstadt Stuttgart, LUBW, MobiData BW / NVBW, BKG and the basemap GeoBasis-DE / BKG (CC BY 4.0). Source-specific terms are in [SOURCES_AND_RIGHTS.md](../SOURCES_AND_RIGHTS.md) and [LICENSE.md](../LICENSE.md).
 
-Author: Mohammadreza Bakhshi. Results status: December 2026; published 13 December 2026, updated 27 December 2026.
+Author: Mohammadreza Bakhshi. Results status: December 2026; published 13 December 2026, updated 29 December 2026.
