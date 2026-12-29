@@ -1,62 +1,67 @@
 {
   "output": "Fussgaengeratlas_Stuttgart.gpkg",
-  "sha256": "f0ecfae2354ec640f88cecd1db1f2da69d72ddd2a13c024a3ac61b2c6fc8cb74",
-  "size_bytes": 242028544,
+  "sha256": "105f4afa16e9f801af3462fd38736a68e1cd31526430b0b2826590cdfd452336",
+  "size_bytes": 240676864,
   "parts": [
     {
       "name": "network.gpkg.gz.part001",
       "size_bytes": 8388608,
-      "sha256": "5c57a4f437c8fc9840cccdcec1bc4f8783fb03ae3b8638151d04abd87b19566d"
+      "sha256": "69cb6caf5cf41cf68243f0f74f6b03a6940fc274788e0bba13caf0a92170acb2"
     },
     {
       "name": "network.gpkg.gz.part002",
       "size_bytes": 8388608,
-      "sha256": "503b936ad97994777589e6d72f7215ccd8e1735291f2d611f0ce599df83d7aa9"
+      "sha256": "681e8a5755330dd24c9640fd90495b5091acc3f99ba5f29b085f29be71d4d18a"
     },
     {
       "name": "network.gpkg.gz.part003",
       "size_bytes": 8388608,
-      "sha256": "cc63c71b5698c7269f5f31540c4f4f0bfd3273bd4fbc0600949fb469bab44f08"
+      "sha256": "ea55629f755d937edc5402472cc5bc61d6abcc03e3b200df3a01f43d75fea367"
     },
     {
       "name": "network.gpkg.gz.part004",
       "size_bytes": 8388608,
-      "sha256": "20d08baaab4f18244785bec8ece5a72ddacbd30a904eaea8bec8c54169e14cf6"
+      "sha256": "f6163396fcd6729ae988dfd252b8e9a49b14de66129fb4de7eb372b5f8dad718"
     },
     {
       "name": "network.gpkg.gz.part005",
       "size_bytes": 8388608,
-      "sha256": "f4a8c0faf4392a6fae82a9b0ef1ee62c95418053241774b8623698f254617230"
+      "sha256": "3a1b515ab900e736dc64da6205cd1457809abdf71e11ff01f58fae7747dfb49a"
     },
     {
       "name": "network.gpkg.gz.part006",
       "size_bytes": 8388608,
-      "sha256": "f5acb8f0d72bf5b101a1b9151bd941f9a2395f17c23d5d99c58bf242a7f3500c"
+      "sha256": "176e91aa9c144d19073e9849d23195f07d56157855e15de165701a58852c80c7"
     },
     {
       "name": "network.gpkg.gz.part007",
       "size_bytes": 8388608,
-      "sha256": "c7187f1856541ced044ef7238149a841f0e17d5949a6e202922062ae0048688b"
+      "sha256": "a078f4359a249d99d549fa4941d06ffbbc7fac3cb4182f552d82214cf631f0f7"
     },
     {
       "name": "network.gpkg.gz.part008",
       "size_bytes": 8388608,
-      "sha256": "85b2d5f54e80e81a81386f5eef29dd040918e85818a62b9cba311dd7eb157451"
+      "sha256": "f7593a921ac7bfb05384b6d9eee95e0cbf80321300c3a4378b14270e864d37c1"
     },
     {
       "name": "network.gpkg.gz.part009",
       "size_bytes": 8388608,
-      "sha256": "f2484103941720305b72d896db6e4b11014bb8a3aee1e4c98bdaa83d6e2a49c9"
+      "sha256": "afc9808c4f93b2806e0137d617a710738d90970e52fecbd71a4e478b83f32e4c"
     },
     {
       "name": "network.gpkg.gz.part010",
       "size_bytes": 8388608,
-      "sha256": "e437c08b9f671872d775bd15a91ce86625df8b213ed33808c124cbfec8bbce4e"
+      "sha256": "34ff1eedb9fd17b2e92610d3218c59a9dd94f78311f67f5a7966353a14c48067"
     },
     {
       "name": "network.gpkg.gz.part011",
-      "size_bytes": 6851774,
-      "sha256": "78844d761cc663746b52cf6730fc0454f456f702298a1e5fde61acce9c4037ea"
+      "size_bytes": 8388608,
+      "sha256": "d054d9afe1bf7193b18bbfa1bd3316bf97caedb3b2e9085e4dedb8daf665d3d1"
+    },
+    {
+      "name": "network.gpkg.gz.part012",
+      "size_bytes": 709879,
+      "sha256": "b4acd1c80dab8c37a1c4e0709f152e9a1a29604d2150452d088d71c3d66a668a"
     }
   ]
 }

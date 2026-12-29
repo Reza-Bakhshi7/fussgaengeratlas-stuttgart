@@ -179,19 +179,19 @@
     "surface_class": [
       [
         "good",
-        21981
+        36323
       ],
       [
         "medium",
-        14122
+        14272
       ],
       [
         "poor",
-        4047
+        4272
       ],
       [
         "unknown",
-        29619
+        14902
       ]
     ],
     "wind_exposure_class": [
@@ -237,19 +237,19 @@
       ],
       [
         "high",
-        10175
+        22889
       ],
       [
         "low",
-        14449
+        13277
       ],
       [
         "medium",
-        12248
+        20029
       ],
       [
         "none",
-        26369
+        7046
       ]
     ],
     "shadow_class_winter": [
@@ -259,33 +259,33 @@
       ],
       [
         "high",
-        27205
+        32026
       ],
       [
         "low",
-        9338
+        8549
       ],
       [
         "medium",
-        13407
+        13697
       ],
       [
         "none",
-        13291
+        8969
       ]
     ],
     "utci_class": [
       [
         null,
-        6531
+        6528
       ],
       [
         "strong",
-        19720
+        39520
       ],
       [
         "very_strong",
-        43518
+        23721
       ]
     ],
     "utci_class_winter": [
@@ -295,11 +295,11 @@
       ],
       [
         "moderate",
-        50046
+        45640
       ],
       [
         "strong",
-        13195
+        17601
       ]
     ]
   },
@@ -317,7 +317,7 @@
     "shadow_pct": {
       "min": 0.0,
       "max": 100.0,
-      "missing": 6531
+      "missing": 6528
     },
     "shadow_pct_winter": {
       "min": 0.0,
@@ -332,7 +332,7 @@
     "utci_avg": {
       "min": 36.300000000000004,
       "max": 38.88333333333333,
-      "missing": 6531
+      "missing": 6528
     },
     "utci_avg_winter": {
       "min": -14.3,

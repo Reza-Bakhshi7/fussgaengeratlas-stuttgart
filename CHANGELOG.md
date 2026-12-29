@@ -1,5 +1,9 @@
 # Changelog
 
+## Data quality revision 2026-12-30 — 30 December 2026
+
+Improved data quality: OpenStreetMap attributes of the network segments (surface, smoothness, width, lighting, wheelchair, access and related fields), shade and UTCI values were revised. Shade is now calculated with the LGL surface model nDOM1 and terrain model DGM1. Network geometry, slope, wind and noise values, buildings and point layers are unchanged. The handbooks and the district analysis results in results/ were updated accordingly. Checksums updated.
+
 ## Data quality revision 2026-12-29 — 29 December 2026
 
 Improved data quality: building footprints, endpoint elevations and the values derived from them (slope, shade, UTCI, wind index) were revised. Network geometry, point layers, surface and noise values are unchanged. The handbooks and the district analysis results in results/ were updated accordingly. Checksums updated.
