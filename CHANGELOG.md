@@ -1,5 +1,9 @@
 # Changelog
 
+## Data quality revision 2026-12-31 — 31 December 2026
+
+Improved data quality of the district analysis in results/: the district network (4,228.7 km) is selected with the access attributes of the current edition. District lengths, shares, ranking, workbook, slides and 16 district maps were updated. The atlas data are unchanged. Checksums updated.
+
 ## Data quality revision 2026-12-30 — 30 December 2026
 
 Improved data quality: OpenStreetMap attributes of the network segments (surface, smoothness, width, lighting, wheelchair, access and related fields), shade and UTCI values were revised. Shade is now calculated with the LGL surface model nDOM1 and terrain model DGM1. Network geometry, slope, wind and noise values, buildings and point layers are unchanged. The handbooks and the district analysis results in results/ were updated accordingly. Checksums updated.

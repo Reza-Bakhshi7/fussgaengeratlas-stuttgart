@@ -21,3 +21,5 @@ Use SOURCES_AND_RIGHTS.md for attribution and licences. Public download availabi
 The data quality revision of 29 December 2026 recalculated building footprints, endpoint elevations and the values derived from them (slope, shade, UTCI, wind index). Its additional input files are listed with SHA-256 in source_metadata/revision_2026-12-29.csv.
 
 The data quality revision of 30 December 2026 updated the OpenStreetMap attributes of the network segments (surface, smoothness, width, lighting, wheelchair, access and related fields), shade and UTCI values. Its input files are listed with SHA-256 in source_metadata/revision_2026-12-30.csv; methods/METHOD_REVIEW.md, item 9, describes the calculation.
+
+The data quality revision of 31 December 2026 updated the district analysis in results/; the atlas data are unchanged. methods/METHOD_REVIEW.md, item 10, gives the selection rule.

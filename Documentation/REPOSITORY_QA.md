@@ -10,6 +10,10 @@ All eleven replacement SVGs parse and render as independent vector images; filen
 
 The root checksum manifest covers its listed delivery/documentation files. Additional author-supplied source extracts are catalogued separately in source_metadata/INVENTORY.csv by Git blob identity and size. A recorded checksum or object identity confirms bytes, not rights or scientific correctness.
 
+## Data quality revision, checked 31 December 2026
+
+The GeoPackage is identical to the previous edition. The selection rule was tested on all 69,769 segments. The district network has 60,870 segments and 4,228.7 km in 23 districts. Recalculating the previous edition with the same code reproduces its published workbook and ranking. The workbook, the slides and their 16 district maps were updated from the same values.
+
 ## Data quality revision, checked 30 December 2026
 
 SQLite integrity and foreign-key checks pass. The main network keeps 69,769 unique atlas IDs and unchanged geometries; all seven thematic tables match it on identifiers, geometry bytes and every shared attribute. All other layers are identical to the previous edition. 69,555 segments carry the attributes of the OSM way they lie on; 214 segments whose way is not in the extract have no OSM attributes. Every segment outside the forest class has shade and UTCI values. Recalculating the previous edition with the same code reproduces its published district shares and ranking. The district workbook, the slides and their 16 affected maps were updated from the same values.
